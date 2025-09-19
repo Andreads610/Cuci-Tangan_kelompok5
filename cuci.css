@@ -1,0 +1,13 @@
+img{
+    width: 100vw;
+    height: auto;
+    display: block;
+}
+
+body{
+    margin: 0%;
+    padding: 0%;
+    height: 100vh;
+    overflow-y: auto;
+    overflow-x: hidden;
+}
